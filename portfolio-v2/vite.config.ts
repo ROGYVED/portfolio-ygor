@@ -2,6 +2,6 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/portfolio-ygor/' : '/',
+  base: '/portfolio-ygor/',
   plugins: [react()],
 })
